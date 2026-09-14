@@ -32,6 +32,12 @@ This mechanism reflects a central observation in neuroinflammatory biology: the 
 
 Neuronal damage (D) is driven primarily by M1 microglia and their cytokine products (IL-1β, IL-12), while being moderated by anti-inflammatory signals (IL-10) through Hill-function inhibition. Damage is resolved through microglial-mediated clearance by both M1 and M2 microglia, along with astrocyte-mediated repair (promoted by Aq and suppressed by Ap). This balance defines a critical window for therapeutic intervention: damage control is most effective when M2 recruitment and Aq-mediated repair are able to offset M1-driven injury.
 
+## Model Attributions
+
+The mathematical framework implemented in this repository is based primarily on the models developed by **Vaughan et al. (2018)** and **Puri et al. (2010)**. The present implementation adapts and extends these formulations to investigate how ROS-dependent microglial polarization and feedback between microglial and astrocytic phenotypes influence the progression of neuroinflammation and neurodegeneration following acute brain injury or inflammatory insult.
+
+While the primary equations and underlying biological mechanisms are derived from these published models, several terms and parameterizations have been modified to reflect the goals and assumptions of the present model. In particular, the model extends the underlying framework by incorporating astrocyte–microglia crosstalk and associated feedback mechanisms, as well as the direct incorporation of ROS as a discrete independent input. The resulting system is presented as an independent implementation and extension of the referenced frameworks.
+
 ## Model Schematic
 
 [**Model schematic diagram**]
@@ -132,12 +138,6 @@ glial-crosstalk-ode-model/
 ├── README.md
 └── pyproject.toml
 ```
-
-## Model Attributions
-
-The mathematical framework implemented in this repository is based primarily on the models developed by **Vaughan et al. (2018)** and **Puri et al. (2010)**. The present implementation adapts and extends these formulations to investigate how ROS-dependent microglial polarization and feedback between microglial and astrocytic phenotypes influence the progression of neuroinflammation and neurodegeneration following acute brain injury or inflammatory insult.
-
-While the primary equations and underlying biological mechanisms are derived from these published models, several terms and parameterizations have been modified to reflect the goals and assumptions of the present model. In particular, the model extends the underlying framework by incorporating astrocyte–microglia crosstalk and associated feedback mechanisms, as well as the direct incorporation of ROS as a discrete independent input. The resulting system is presented as an independent implementation and extension of the referenced frameworks.
 
 ## Parameterization
 
