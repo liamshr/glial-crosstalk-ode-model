@@ -4,13 +4,13 @@
 
 This repository contains a qualitative, dimensionless model of neuroinflammatory dynamics following acute brain injury or inflammatory insult. The model captures macroscopic cellular interactions between microglial and astrocytic inflammatory polarization states in response to reactive oxygen species (ROS).
 
-This model, rather than attempting to capture molecular-scale details of the feedback mechanisms, operates at the population level, tracking the balance between pro-inflammatory M1 microglia (amplifying damage) and anti-inflammatory M2 microglia (promoting recovery), within a relative threshold of reasonable pro-inflammatory reactions, alongside the recruitment of astrocytes between quiescent (Aq) and reactive pro-inflammatory (Ap) states. The interplay of these glial populations, their cytokine outputs, and ROS-dependent feedback determines whether the system resolves to normalized inflammation levels or transitions to chronic neurodegeneration.
+Rather than attempting to capture molecular-scale details of the feedback mechanisms, this model operates at the population level, tracking the balance between pro-inflammatory M1 microglia (amplifying damage) and anti-inflammatory M2 microglia (promoting recovery), within a relative threshold of reasonable pro-inflammatory reactions, beside the recruitment of astrocytes between quiescent (Aq) and reactive pro-inflammatory (Ap) states. The crosstalk of these glial populations, their cytokine outputs, and ROS-dependent feedback determines whether the system resolves to normalized inflammation levels or transitions to chronic neurodegeneration.
 
 ## Biological Mechanisms
 
 ### Neuroinflammation and Glial Activation
 
-Following injury in the central nervous system, microglia rapidly respond to signals of cellular threat, activating and polarizing into distinct phenotypes. **M1 microglia** produce pro-inflammatory cytokines such as IL-1β and IL-12, which amplify ROS production, and drive neuronal damage. Contrastingly, **M2 microglia** produce anti-inflammatory cytokines IL-4 and IL-10, which suppress M1 activity and promote tissue repair.
+Following injury in the central nervous system, microglia respond rapidly to signals of cellular threat, activating and polarizing into distinct inflammatory-based phenotypes. **M1 microglia** produce pro-inflammatory cytokines such as IL-1β and IL-12, which amplify ROS production, and drive neuronal damage. Contrastingly, **M2 microglia** produce anti-inflammatory cytokines IL-4 and IL-10, which suppress M1 activity and promote tissue repair.
 
 This polarization is dynamic as M1 microglia can be converted to the M2 phenotype through exposure to anti-inflammatory signals (IL-4 and IL-10 cytokines), and vice versa.
 
