@@ -66,7 +66,7 @@ def simulate(t_span=(0.0, 150.0), *, t_eval=None, y0=None, params=DEFAULT_PARAME
              method="RK45", rtol=1e-6, atol=1e-9):
     """Integrate the model and return scipy's ``OdeResult``."""
     if t_eval is None:
-        t_eval = np.linspace(t_span[0], t_span[1], 1000)
+        t_eval = np.linspace(t_span[0], t_span[1], 15001)
     return solve_ivp(lambda t, y: rhs(t, y, params), t_span,
                      initial_conditions() if y0 is None else np.asarray(y0, dtype=float),
                      t_eval=t_eval, method=method, rtol=rtol, atol=atol)

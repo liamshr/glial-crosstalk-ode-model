@@ -16,11 +16,11 @@ def trajectory_figure(solution, output=None, *, title=None, dpi=300):
         (("Aq", "Ap"), "Astroglia", ("#16a085", "#8e44ad")),
         (("D",), "Damage signal", ("#2c3e50",)),
     ]
-    for ax, (names, title, colors) in zip(axes, groups):
+    for ax, (names, group_title, colors) in zip(axes, groups):
         for name, color in zip(names, colors):
             ax.plot(solution.t, solution.y[STATE_NAMES.index(name)], label=name, lw=2, color=color)
         ax.set_ylabel("a.u.")
-        ax.set_title(title)
+        ax.set_title(group_title)
         ax.legend(ncol=len(names), frameon=False)
     axes[-1].set_xlabel("Time (a.u.)")
     if title is not None:
