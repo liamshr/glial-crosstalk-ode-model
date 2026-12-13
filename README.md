@@ -40,7 +40,7 @@ While the primary equations and underlying biological mechanisms are derived fro
 
 ## Model Schematic
 
-[**Model schematic diagram**]
+![Model schematic diagram](figures/glial_crosstalk_schematic.png)
 
 ## Mathematical Model
 
