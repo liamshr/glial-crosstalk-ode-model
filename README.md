@@ -107,13 +107,13 @@ ROS inputs of 0.00, 0.01, 31.62, and 100000.00, the ROS sensitivity analysis,
 and the standalone Euler microglial polarization simulation at the same four ROS
 inputs. The generation script does not produce phase portraits.
 
-### Interactive Exploration
+### Interactive Model Exploration
 
 ```bash
 jupyter lab
 ```
 
-Open `notebooks/model_walkthrough.ipynb` for a commented baseline simulation, bifurcation analysis as ROS varies, and a walkthrough of the model logic. The original analysis notebook (`notebooks/model_walkthrough_original.ipynb`) is saved for reference.
+Open `notebooks/model_walkthrough.ipynb` for a baseline simulation, bifurcation analysis as ROS varies, and a walkthrough of the model logic. The original analysis notebook (`notebooks/model_walkthrough_original.ipynb`) is also saved for reference.
 
 ## Repository Structure
 
