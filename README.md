@@ -128,6 +128,7 @@ glial-crosstalk-ode-model/
 ├── scripts/
 │   ├── euler_microglial_polarization.py
 │   ├── generate_figures.py
+│   ├── parameter_fitting.py
 │   └── sensitivity_analysis.py
 ├── notebooks/
 │   ├── model_walkthrough.ipynb
@@ -141,7 +142,7 @@ glial-crosstalk-ode-model/
 
 ## Parameterization
 
-Parameters from the underlying microglia based equations in the neuroinflammatory model were selected using the ranges and biological constraints reported by Vaughan et al. (2018). Where parameters were provided as ranges, the midpoint was used as the baseline value to provide a reproducible nominal parameter set. Parameters introduced for astrocyte-mediated interactions were assigned temporary values based on qualitative biological relationships and the intended relative timescales of the modeled processes. The overall simulations were robust and for a large amount of parameters, only changed when parameters were shifted drastically. These parameters are treated as modeling assumptions rather than experimentally validated estimates. Parameter sensitivity for the modeling goal was subsequently evaluated to assess their influence on model behavior.
+Parameters from the underlying microglia based equations in the neuroinflammatory model were selected using prior ranges based on Vaughan et al. (2018), taken from its supplementary Cluster 1 ranges where reported and otherwise set broadly. For each parameter, 500 values were sampled log-uniformly within its range, and the median of the samples (in log space) was used as the baseline value, which places it near the geometric midpoint of the range. This procedure is in `scripts/parameter_fitting.py`. Because the sampling is not seeded, rerunning it gives slightly different values; the values used in the model are stored in `src/glial_crosstalk/parameters.py`. The microglial decay rates (μ_M1 and μ_M2) were not part of this sampling. Parameters introduced for astrocyte-mediated interactions were assigned temporary values based on qualitative biological relationships and the intended relative timescales of the modeled processes. The overall simulations were robust and for a large amount of parameters, only changed when parameters were shifted drastically. These parameters are treated as modeling assumptions rather than experimentally validated estimates. Parameter sensitivity for the modeling goal was subsequently evaluated to assess their influence on model behavior.
 
 ## Future Research and Alternate Directions
 
