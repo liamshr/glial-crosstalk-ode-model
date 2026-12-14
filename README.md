@@ -68,7 +68,7 @@ $$\frac{dA_q}{dt} = s_{A_q} + k_{A_q M_2} M_2 + (A_p \to A_q) - (A_q \to A_p) - 
 
 $$\frac{dA_p}{dt} = (A_q \to A_p) - (A_p \to A_q) - \mu_{A_p} A_p$$
 
-$$\frac{dD}{dt} = \frac{\alpha_{n12}[\text{IL-12}] + \alpha_{n1}[\text{IL-1}\beta]}{1 + ([\text{IL-10}]/a_{\infty 2})^2} r_{M1} M_1 - (\gamma_{M1} M_1 + \gamma_{M2} M_2) D - (\psi_{A_p} A_p - \psi_{A_q} A_q) D$$
+$$\frac{dD}{dt} = \frac{\alpha_{n12}[\text{IL-12}] + \alpha_{n1}[\text{IL-1}\beta]}{1 + ([\text{IL-10}]/a_{\infty 2})^2} + r_{M1} M_1 - (\gamma_{M1} M_1 + \gamma_{M2} M_2) D + (\psi_{A_p} A_p - \psi_{A_q} A_q) D$$
 
 Where:
 - **Astroglial phenotype conversion**: $A_q \to A_p = k_{A_q 2 A_p} A_q (k_{A_p M_1} M_1 + k_{A_p D} D)$ and $A_p \to A_q = k_{A_p 2 A_q} A_p M_2$
