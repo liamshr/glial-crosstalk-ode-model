@@ -5,11 +5,12 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 
 from .core import STATE_NAMES, rates
+from .parameters import DEFAULT_PARAMETERS
 
 
-def trajectory_figure(solution, output=None, *, title=None, dpi=300):
+def trajectory_figure(solution, output=None, *, title=None, dpi=300, params=DEFAULT_PARAMETERS):
     """Plot all biological groups and auxiliary recruitment rates."""
-    fig, axes = plt.subplots(4, 1, figsize=(9, 12), sharex=True, constrained_layout=True)
+    fig, axes = plt.subplots(5, 1, figsize=(9, 14), sharex=True, constrained_layout=True)
     groups = [
         (("M1", "M2"), "Microglia", ("#c0392b", "#2980b9")),
         (("IL1", "IL12", "IL10", "IL4"), "Cytokines", ("#e67e22", "#f39c12", "#3498db", "#1abc9c")),
@@ -22,6 +23,12 @@ def trajectory_figure(solution, output=None, *, title=None, dpi=300):
         ax.set_ylabel("a.u.")
         ax.set_title(group_title)
         ax.legend(ncol=len(names), frameon=False)
+    rate_series = [rates(solution.y[:, i], params) for i in range(solution.y.shape[1])]
+    for name, color in (("Rm1", "#c0392b"), ("Rm2", "#2980b9")):
+        axes[-1].plot(solution.t, [r[name] for r in rate_series], label=name, lw=2, color=color)
+    axes[-1].set_ylabel("a.u.")
+    axes[-1].set_title("Microglial recruitment rates")
+    axes[-1].legend(ncol=2, frameon=False)
     axes[-1].set_xlabel("Time (a.u.)")
     if title is not None:
         fig.suptitle(title)
